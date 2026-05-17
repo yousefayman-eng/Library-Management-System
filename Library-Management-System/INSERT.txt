@@ -1,0 +1,78 @@
+INSERT INTO AUTHOR VALUES (1, 'Youssef', 'Ayman', 'Computer Engineering student at MNU', 'youssef@email.com');
+INSERT INTO AUTHOR VALUES (2, 'Naghib', 'Mahfouz', 'Egyptian writer and Nobel laureate', 'naghib@email.com');
+INSERT INTO AUTHOR VALUES (3, 'Ahmed', 'Khaled Towfik', 'Father of Egyptian horror literature', 'ahmed.k@email.com');
+INSERT INTO AUTHOR VALUES (4, 'Taha', 'Hussein', 'Dean of Arabic Literature', 'taha@email.com');
+INSERT INTO AUTHOR VALUES (5, 'Elif', 'Shafak', 'Turkish-British novelist', 'elif@email.com');
+INSERT INTO AUTHOR VALUES (6, 'Fyodor', 'Dostoevsky', 'Russian novelist and philosopher', 'fyodor@email.com');
+INSERT INTO AUTHOR VALUES (7, 'Agatha', 'Christie', 'Queen of Crime', 'agatha@email.com');
+INSERT INTO AUTHOR VALUES (8, 'George', 'Orwell', 'English novelist and essayist', 'george@email.com');
+INSERT INTO AUTHOR VALUES (9, 'Paulo', 'Coelho', 'Brazilian lyricist and novelist', 'paulo@email.com');
+INSERT INTO AUTHOR VALUES (10, 'J.K.', 'Rowling', 'Author of Harry Potter series', 'jk@email.com');
+
+INSERT INTO CUSTOMER VALUES (101, 'Ahmed', 'Ali', 'ahmed.ali@gmail.com');
+INSERT INTO CUSTOMER VALUES (102, 'Sara', 'Hassan', 'sara.h@gmail.com');
+INSERT INTO CUSTOMER VALUES (103, 'Mohamed', 'Omar', 'm.omar@gmail.com');
+INSERT INTO CUSTOMER VALUES (104, 'Mona', 'Zaki', 'mona.z@gmail.com');
+INSERT INTO CUSTOMER VALUES (105, 'Khaled', 'Said', 'khaled@gmail.com');
+INSERT INTO CUSTOMER VALUES (106, 'Layla', 'Fouad', 'layla@gmail.com');
+INSERT INTO CUSTOMER VALUES (107, 'Amr', 'Diab', 'amr@gmail.com');
+INSERT INTO CUSTOMER VALUES (108, 'Hoda', 'Samy', 'hoda@gmail.com');
+INSERT INTO CUSTOMER VALUES (109, 'Ziad', 'Nabil', 'ziad@gmail.com');
+INSERT INTO CUSTOMER VALUES (110, 'Nora', 'Kamal', 'nora@gmail.com');
+
+INSERT INTO STAFF VALUES (2001, 'Hany', 'Adel', 'Manager');
+INSERT INTO STAFF VALUES (2002, 'Eman', 'Nagy', 'Librarian');
+INSERT INTO STAFF VALUES (2003, 'Samy', 'Bakr', 'Librarian');
+INSERT INTO STAFF VALUES (2004, 'Rania', 'Ezzat', 'Receptionist');
+INSERT INTO STAFF VALUES (2005, 'Adel', 'Emam', 'Security');
+INSERT INTO STAFF VALUES (2006, 'Faten', 'Hamama', 'Archivist');
+INSERT INTO STAFF VALUES (2007, 'Yassin', 'Taha', 'Librarian');
+INSERT INTO STAFF VALUES (2008, 'Mai', 'Selim', 'Admin');
+INSERT INTO STAFF VALUES (2009, 'Tamer', 'Hosny', 'Events Coordinator');
+INSERT INTO STAFF VALUES (2010, 'Sherine', 'Ahmed', 'Librarian');
+
+INSERT INTO BOOK VALUES ('978-01', 'Cloud Computing 101', 'Tech', 250.00, TO_DATE('2023-01-01', 'YYYY-MM-DD'), 1);
+INSERT INTO BOOK VALUES ('978-02', 'The Thief and the Dogs', 'Novel', 120.00, TO_DATE('1961-01-01', 'YYYY-MM-DD'), 2);
+INSERT INTO BOOK VALUES ('978-03', 'Utopia', 'Sci-Fi', 95.50, TO_DATE('2008-01-01', 'YYYY-MM-DD'), 3);
+INSERT INTO BOOK VALUES ('978-04', 'The Days', 'Biography', 80.00, TO_DATE('1929-01-01', 'YYYY-MM-DD'), 4);
+INSERT INTO BOOK VALUES ('978-05', 'The Forty Rules of Love', 'Philosophy', 180.00, TO_DATE('2009-01-01', 'YYYY-MM-DD'), 5);
+INSERT INTO BOOK VALUES ('978-06', 'Crime and Punishment', 'Classic', 150.00, TO_DATE('1866-01-01', 'YYYY-MM-DD'), 6);
+INSERT INTO BOOK VALUES ('978-07', 'Murder on the Orient Express', 'Mystery', 110.00, TO_DATE('1934-01-01', 'YYYY-MM-DD'), 7);
+INSERT INTO BOOK VALUES ('978-08', '1984', 'Dystopian', 130.00, TO_DATE('1949-01-01', 'YYYY-MM-DD'), 8);
+INSERT INTO BOOK VALUES ('978-09', 'The Alchemist', 'Adventure', 140.00, TO_DATE('1988-01-01', 'YYYY-MM-DD'), 9);
+INSERT INTO BOOK VALUES ('978-10', 'Harry Potter', 'Fantasy', 200.00, TO_DATE('1997-01-01', 'YYYY-MM-DD'), 10);
+
+INSERT INTO EVENT VALUES (301, 'Cloud Workshop', TO_DATE('2026-06-01', 'YYYY-MM-DD'), 1);
+INSERT INTO EVENT VALUES (302, 'Literary Night', TO_DATE('2026-06-15', 'YYYY-MM-DD'), 2);
+INSERT INTO EVENT VALUES (303, 'Horror Stories Marathon', TO_DATE('2026-07-01', 'YYYY-MM-DD'), 3);
+INSERT INTO EVENT VALUES (304, 'Blind Insight Seminar', TO_DATE('2026-07-10', 'YYYY-MM-DD'), 4);
+INSERT INTO EVENT VALUES (305, 'Sufism Talk', TO_DATE('2026-08-01', 'YYYY-MM-DD'), 5);
+INSERT INTO EVENT VALUES (306, 'Russian Lit Class', TO_DATE('2026-08-20', 'YYYY-MM-DD'), 6);
+INSERT INTO EVENT VALUES (307, 'Detective Quiz', TO_DATE('2026-09-05', 'YYYY-MM-DD'), 7);
+INSERT INTO EVENT VALUES (308, 'Politics in Fiction', TO_DATE('2026-09-15', 'YYYY-MM-DD'), 8);
+INSERT INTO EVENT VALUES (309, 'Personal Growth Summit', TO_DATE('2026-10-01', 'YYYY-MM-DD'), 9);
+INSERT INTO EVENT VALUES (310, 'Magic of Writing', TO_DATE('2026-10-20', 'YYYY-MM-DD'), 10);
+
+INSERT INTO COPY VALUES (1, '978-01', 'New', 'Yes', 101, TO_DATE('2026-05-10', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (2, '978-02', 'Used', 'No', 102, TO_DATE('2026-05-11', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (3, '978-03', 'New', 'Yes', 103, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (4, '978-04', 'Old', 'No', 104, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (5, '978-05', 'New', 'No', 105, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (6, '978-06', 'New', 'No', 106, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (7, '978-07', 'Used', 'Yes', 107, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (8, '978-08', 'New', 'No', 108, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (9, '978-09', 'New', 'Yes', 109, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+INSERT INTO COPY VALUES (10, '978-10', 'New', 'No', 110, TO_DATE('2026-05-12', 'YYYY-MM-DD'));
+
+INSERT INTO RECOMMENDS VALUES (2002, '978-01', 'Must read for tech students!');
+INSERT INTO RECOMMENDS VALUES (2002, '978-02', 'A masterpiece of Arabic fiction.');
+INSERT INTO RECOMMENDS VALUES (2003, '978-03', 'Chilling vision of the future.');
+INSERT INTO RECOMMENDS VALUES (2003, '978-04', 'Essential biography.');
+INSERT INTO RECOMMENDS VALUES (2007, '978-05', 'Beautifully written.');
+INSERT INTO RECOMMENDS VALUES (2007, '978-06', 'Deeply psychological.');
+INSERT INTO RECOMMENDS VALUES (2010, '978-07', 'Classic mystery!');
+INSERT INTO RECOMMENDS VALUES (2010, '978-08', 'Timeless and scary.');
+INSERT INTO RECOMMENDS VALUES (2002, '978-09', 'Follow your dreams.');
+INSERT INTO RECOMMENDS VALUES (2003, '978-10', 'Magical experience.');
+
+COMMIT;
